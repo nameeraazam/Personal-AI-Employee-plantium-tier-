@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "52a287ddd12b1ad6",
+    "type": "split",
+    "children": [
+      {
+        "id": "d1ab9fc235a4393d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0cec5f765dcbed4c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "personal-employe-bronze-FTEs/AI_Employee_Vault/Dashboard.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d5bb46833828e3f6",
+    "type": "split",
+    "children": [
+      {
+        "id": "37a857af1e258909",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "74ad02522f56751f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "187d99fe2606a705",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9e7c08c0f190dc8a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "89dd775a1ed787bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "15b3779c34169ad1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ed1485e1ba89cf39",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "personal-employe-bronze-FTEs/AI_Employee_Vault/Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "739014806f6c33ab",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "personal-employe-bronze-FTEs/AI_Employee_Vault/Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "1afed79851130911",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5c2e6fe4d7546a38",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b5310b3a5909f60a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "personal-employe-bronze-FTEs/AI_Employee_Vault/Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "74ad02522f56751f",
+  "lastOpenFiles": [
+    "personal-employe-bronze-FTEs/linkedin_post.py",
+    "personal-employe-bronze-FTEs/Skills/SKILL_LinkedIn_Post.md",
+    "personal-employe-bronze-FTEs/Skills",
+    "personal-employe-bronze-FTEs/whatsapp_watcher.py",
+    "personal-employe-bronze-FTEs/AI_Employee_Vault/Needs_Action/2026-03-09_gmail_Why Your IELTS Reading Score Won't Improve.md",
+    "personal-employe-bronze-FTEs/AI_Employee_Vault/Needs_Action/2026-03-09_gmail_[Webinar alert] We're about to start!.md",
+    "personal-employe-bronze-FTEs/AI_Employee_Vault/Needs_Action/2026-03-09_gmail_Syeda Nameera, your password was successfully rese.md",
+    "personal-employe-bronze-FTEs/AI_Employee_Vault/Needs_Action/2026-03-09_gmail_New device registration for Remember me.md",
+    "personal-employe-bronze-FTEs/AI_Employee_Vault/Needs_Action/2026-03-09_gmail_URGENT_ Test Gmail Watcher.md",
+    "personal-employe-bronze-FTEs/AI_Employee_Vault/Needs_Action/2026-03-09_gmail_Urgent_ Invoice payment reminder.md",
+    "personal-employe-bronze-FTEs/AI_Employee_Vault/Logs/processed_emails.txt",
+    "personal-employe-bronze-FTEs/--noauth_local_webserver/Logs/watcher-2026-03-09.log",
+    "personal-employe-bronze-FTEs/--noauth_local_webserver/Logs",
+    "personal-employe-bronze-FTEs/--noauth_local_webserver",
+    "personal-employe-bronze-FTEs/credentials.json",
+    "personal-employe-bronze-FTEs/AI_Employee_Vault/Logs/watcher-2026-03-09.log",
+    "personal-employe-bronze-FTEs/gmail_watcher.py",
+    "personal-employe-bronze-FTEs/credentials.json.json",
+    "personal-employe-bronze-FTEs/QWEN.md"
+  ]
+}

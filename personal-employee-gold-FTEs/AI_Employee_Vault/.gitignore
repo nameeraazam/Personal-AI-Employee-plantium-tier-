@@ -1,37 +1,64 @@
+# ──────────────────────────────────────────────────────────────
 # AI Employee Vault - Git Ignore
+# Prevents committing secrets, tokens, sessions, and logs
+# ──────────────────────────────────────────────────────────────
 
-# Environment and credentials
+# ── SECRETS & CREDENTIALS ────────────────────────────────────
 .env
+.env.*
+!.env.example
 .credentials/
+*.key
+*.pem
+*.p12
+
+# ── TOKEN FILES (OAuth, API) ─────────────────────────────────
+*token*.json
+*token*.pem
+.token
+.tokens
+
+# ── SESSION FILES (browser automation, auth) ─────────────────
+*session*.json
+*.session
+*_session.*
+linkedin_session.json
+playwright_session.json
+
+# ── JSON files (except whitelisted) ──────────────────────────
 *.json
 !package.json
 
-# Logs
+# ── LOGS (content ignored, structure kept via .gitkeep) ──────
 Logs/*.log
 Logs/*.txt
+Logs/processed_*
 !Logs/.gitkeep
+!Logs/README.md
 
-# Session files
-*.session
-*session*.json
-
-# OS files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Python
+# ── Python ───────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
+*.egg
+*.egg-info/
 
-# IDE
+# ── IDE / Editors ────────────────────────────────────────────
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# Temporary files
+# ── OS ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Temporary ────────────────────────────────────────────────
 *.tmp
 *.bak
+
+# ── Generated Briefings (regenerable, don't commit) ──────────
+Briefings/

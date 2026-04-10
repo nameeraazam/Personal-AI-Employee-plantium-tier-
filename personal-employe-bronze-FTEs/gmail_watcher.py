@@ -556,7 +556,7 @@ class GmailWatcher(BaseWatcher):
         Returns:
             Path to the created action file
         """
-        needs_action_path = os.path.join(self.vault_path, "Needs_Action")
+        needs_action_path = os.path.join(self.vault_path, "Needs_Action", "email")
         os.makedirs(needs_action_path, exist_ok=True)
 
         # Generate filename

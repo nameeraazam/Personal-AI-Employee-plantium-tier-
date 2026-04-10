@@ -291,7 +291,8 @@ class GmailWatcher(BaseWatcher):
         return new_items
 
     def create_action_file(self, item: Dict[str, Any]) -> str:
-        needs_action_path = os.path.join(self.vault_path, "Needs_Action")
+        # Support work-zone architecture: write to Needs_Action/email/ subfolder
+        needs_action_path = os.path.join(self.vault_path, "Needs_Action", "email")
         os.makedirs(needs_action_path, exist_ok=True)
 
         timestamp = item['timestamp']

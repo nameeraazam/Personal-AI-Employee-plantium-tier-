@@ -325,10 +325,11 @@ class GmailWatcher(BaseWatcher):
         Returns:
             Path to the created action file
         """
-        needs_action_path = os.path.join(self.vault_path, "Needs_Action")
+        # Support work-zone architecture: write to Needs_Action/email/ subfolder
+        needs_action_path = os.path.join(self.vault_path, "Needs_Action", "email")
         os.makedirs(needs_action_path, exist_ok=True)
-        
-        # Generate filename
+
+        # Generate filename — work-zone aware
         timestamp = item['timestamp']
         safe_title = self._sanitize_filename(item['title'][:50])
         filename = f"{timestamp.strftime('%Y-%m-%d')}_gmail_{safe_title}.md"

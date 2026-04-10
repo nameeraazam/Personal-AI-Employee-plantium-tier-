@@ -5,6 +5,8 @@ Available watchers:
 - GmailWatcher: Monitor Gmail for new important unread emails
 - FileSystemWatcher: Monitor a folder for new files
 - Orchestrator: Central control for all watchers
+- WorkZoneManager: Cloud-side work zone management
+- LocalExecutor: Local-side approved action execution
 
 Note: Imports are lazy to avoid circular import warnings when running as module.
 """
@@ -23,6 +25,18 @@ def __getattr__(name):
     elif name == 'Orchestrator':
         from .orchestrator import Orchestrator
         return Orchestrator
+    elif name == 'WorkZoneManager':
+        from .work_zone import WorkZoneManager
+        return WorkZoneManager
+    elif name == 'LocalExecutor':
+        from .local_executor import LocalExecutor
+        return LocalExecutor
+    elif name == 'HealthMonitor':
+        from .watchdog import HealthMonitor
+        return HealthMonitor
+    elif name == 'CEOBriefingGenerator':
+        from .ceo_briefing import CEOBriefingGenerator
+        return CEOBriefingGenerator
     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
-__all__ = ['BaseWatcher', 'GmailWatcher', 'FileSystemWatcher', 'Orchestrator']
+__all__ = ['BaseWatcher', 'GmailWatcher', 'FileSystemWatcher', 'Orchestrator', 'WorkZoneManager', 'LocalExecutor', 'HealthMonitor', 'CEOBriefingGenerator']
